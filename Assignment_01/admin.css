@@ -1,0 +1,89 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb);
+}
+
+
+.login-container{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+
+.login-box{
+    width:450px;
+    padding:40px;
+    
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.2);
+    border-radius:20px;
+    text-align:center;
+}
+
+.login-box h1{
+    color:#fff;
+    margin-bottom:30px;
+    letter-spacing:2px;
+    font-size:36px;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.input-box i{
+    position:absolute;
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#94a3b8;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 14px 14px 45px;
+    border:none;
+    outline:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    font-size:16px;
+}
+
+
+.options{
+    text-align:right;
+    margin-bottom:25px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#dbeafe;
+    font-size:14px;
+}
+
+
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:linear-gradient(135deg,#3b82f6,#6366f1);
+    color:white;
+    font-size:17px;
+}
+
